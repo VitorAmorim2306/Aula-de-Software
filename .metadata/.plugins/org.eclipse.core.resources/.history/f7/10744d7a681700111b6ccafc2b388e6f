@@ -1,0 +1,54 @@
+package TestesAppCalculadora;
+
+import static org.junit.Assert.*;
+
+import org.junit.Test;
+
+import FontesAppCalculadora.CalculadoraAritmetica;
+
+public class CalculadoraAritmeticaTeste {
+
+	private double resultadoReal;
+	private double resultadoEsperado;
+	
+	@Test
+	public void testeSomar2com3() {
+		resultadoEsperado = 5;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.somar(2, 3);
+		
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeMultiplicar5com50() {
+		resultadoEsperado = 250;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.multiplicar(5, 50);
+		
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeSubtrair5com3() {
+		resultadoEsperado = 2;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.subtrair(5, 3);
+		
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeDivisao3com7() {
+		resultadoEsperado = 0.4285;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.dividir(3, 7);
+		
+		assertEquals(resultadoEsperado, resultadoReal, 0.0001);
+	}
+
+}

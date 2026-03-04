@@ -1,0 +1,80 @@
+package TestesAppCalculadora;
+
+import static org.junit.Assert.*;
+
+import org.junit.Test;
+
+import FontesAppCalculadora.CalculadoraAritmetica;
+
+public class CalculadoraAritmeticaTeste {
+
+	private double resultadoReal;
+	private double resultadoEsperado;
+	private static int contador = 0;
+	String nomeTeste;
+	
+	@Test
+	public void testeSomar2com3() {
+		nomeTeste = "Teste de soma de 2 com 3";
+		contador = contador + 1;
+		System.out.println("Iniciando o teste numero: " + contador);
+		
+		resultadoEsperado = 5;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.somar(2, 3);
+		
+		System.out.println(nomeTeste);
+		System.out.println("Resultado: " + contador);
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeMultiplicar5com50() {
+		nomeTeste = "Teste de multiplicacao de 5 com 50";
+		contador = contador + 1;
+		System.out.println("Iniciando o teste numero: " + contador);
+		
+		resultadoEsperado = 250;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.multiplicar(5, 50);
+		
+		System.out.println(nomeTeste);
+		System.out.println("Resultado: " + resultadoReal);
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeSubtrair5com3() {
+		nomeTeste = "Teste de subtrair 5 com 3";
+		contador = contador + 1;
+		System.out.println("Iniciando o teste numero: " + contador);
+		
+		resultadoEsperado = 2;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.subtrair(5, 3);
+		
+		System.out.println(nomeTeste);
+		System.out.println("Resultado: " + resultadoReal);
+		assertEquals(resultadoEsperado, resultadoReal, 0);
+	}
+	
+	@Test
+	public void testeDivisao3com7() {
+		nomeTeste = "Teste de divisao de 3 com 7";
+		contador = contador + 1;
+		System.out.println("Iniciando o teste numero: " + contador);
+		
+		resultadoEsperado = 0.4285;
+		
+		CalculadoraAritmetica calculadora = new CalculadoraAritmetica();
+		resultadoReal = calculadora.dividir(3, 7);
+		
+		System.out.println(nomeTeste);
+		System.out.println("Resultado: " + resultadoReal);
+		assertEquals(resultadoEsperado, resultadoReal, 0.0001);
+	}
+
+}

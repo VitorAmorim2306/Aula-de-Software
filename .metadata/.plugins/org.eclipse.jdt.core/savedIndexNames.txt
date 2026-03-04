@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+D:\Palmeiras2\.metadata\.plugins\org.eclipse.jdt.core
+2279265663.index
+1865797976.index
+3889104243.index
+3757935198.index

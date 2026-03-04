@@ -1,0 +1,28 @@
+package FontesAppCalculadora;
+
+public class CalculadoraAritmetica {
+	private int resultadoConta;
+	
+	public double somar(int numero1, int numero2) {
+		resultadoConta = numero1 + numero2;
+		return resultadoConta;
+	}
+	
+	public double subtrair(int numero1, int numero2) {
+		resultadoConta =  numero1 - numero2;
+		return resultadoConta;
+	}
+	
+	public double multiplicar(int numero1, int numero2) {
+		resultadoConta = numero1 * numero2;
+		return resultadoConta;
+	}
+	
+	public double dividir(int numero1, int numero2) {
+		resultadoConta =  numero1 / numero2;
+		return resultadoConta;
+	}
+	
+	
+	
+}
